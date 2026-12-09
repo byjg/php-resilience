@@ -1,12 +1,9 @@
 # Changelog - Version 7.0
 
-> **Status: in development.** This document tracks changes landing on the `7.0` branch.
-> Nothing here is released yet, and the contents may still change.
-
 ## Overview
 
 First release of `byjg/resilience`. There is no earlier version to migrate from — the version
-number starts at 7.0 to line up with [byjg/cache-engine](https://github.com/byjg/php-cache-engine)
+number starts at 7.0 to line up with [byjg/cache-engine](https://opensource.byjg.com/docs/php/cache-engine)
 7.0, which supplies the atomic primitive the `Mutex` is built on.
 
 The library covers two problems that show up whenever work is spread across processes: something is
@@ -17,7 +14,6 @@ not ready yet, and something must happen only once.
 | | |
 |---|---|
 | PHP | `>=8.3 <8.7` — 8.3, 8.4, 8.5 and 8.6 |
-| Required | `psr/simple-cache ^3.0` |
 | Optional | `byjg/cache-engine ^7.0` — needed by `CacheEngineLockStore`, and therefore by any real use of `Mutex` |
 
 ## What's Included

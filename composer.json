@@ -4,8 +4,7 @@
   "type": "library",
   "license": "MIT",
   "require": {
-    "php": ">=8.3 <8.7",
-    "psr/simple-cache": "^3.0"
+    "php": ">=8.3 <8.7"
   },
   "require-dev": {
     "byjg/cache-engine": "^7.0",
