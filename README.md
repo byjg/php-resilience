@@ -77,10 +77,10 @@ $result = $mutex->execute('rebuild-report', fn() => rebuildTheReport(), ttlSecon
 
 ## Requirements
 
-PHP 8.3 or later.
+PHP 8.3 to 8.6.
 
 The `Mutex` needs a store that can perform an atomic set-if-absent. The shipped adapter covers
-[byjg/cache-engine](https://github.com/byjg/php-cache-engine) engines backed by Redis or Memcached:
+[byjg/cache-engine](https://opensource.byjg.com/docs/php/cache-engine) engines backed by Redis or Memcached:
 
 ```bash
 composer require byjg/cache-engine
